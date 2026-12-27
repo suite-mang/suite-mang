@@ -8,6 +8,7 @@ I'm a junior Java backend developer. I build REST APIs with Spring Boot and I'm 
 - **Backend:** Spring Boot, Spring Data JPA, REST APIs
 - **Databases:** PostgreSQL, MongoDB, H2
 - **Tools:** Gradle, Git, Docker (Testcontainers)
+- - **Frontend (basics):** HTML, CSS
 
 ## Featured projects
 
